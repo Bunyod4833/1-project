@@ -1,0 +1,73 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+body {
+    background-image: url(https://mycenter.uz/_next/static/media/homeBg.0badecb8.png);
+    height: 100vh;
+    width:100% ;
+    background-position: center;
+    background-size: cover;
+    overflow: hidden;
+}
+h2 {
+    font-size: 65px;
+    padding-left: 100px;
+}
+p {
+    font-size: 20px;
+    padding-left: 100px;
+}
+
+.rd {
+    padding: 20px 40px;
+    position: sticky;
+}
+
+.wrap1 {
+    margin: 100px auto;
+}
+
+.pad {
+    padding-left: 17px;
+}
+
+.mar {
+    padding-left: 17px;
+}
+
+.nt img {
+    width: 500px;
+    height: 450px;
+    float: right;
+    margin: -500px;
+    margin-right: 15px;
+}
+
+.qn {
+    outline: none;
+    border: none;
+    padding-left: 65px;
+    padding: 10px 6px;
+    border-radius: 10px;
+    margin: 15px;
+    background-color: green;
+    color: white;
+}
+
+.qd {
+    border-color: 1px solid black;
+    outline: none;
+    padding: 10px 25px;
+    border-radius: 10px;
+    margin: 15px;
+    background-color: white;
+    color: black;
+}
+
